@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formule 1</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 20px;
+            border: 5px solid black;
+            background: linear-gradient(to right, blue, white, red);
+        } h1 {
+            text-align: center;
+            text-shadow: 2px 2px 5px gray;
+            color: darkred;
+        }    h2 {
+            color: navy;
+            font-family: 'Georgia', serif;
+        }   p {
+            font-size: 16px;
+            color: black;
+            font-style: italic;
+        }      .note {
+            background-color: rgba(255, 255, 0, 0.3);
+            border-left: 4px solid orange;
+            padding: 10px;
+            font-style: italic;
+        } img {
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+            opacity: 0.9;
+            transition: transform 0.3s, opacity 0.3s;
+        } img:hover {
+            transform: scale(1.05);
+            opacity: 1;
+        } a {
+            color: darkblue;
+            font-weight: bold;
+        }  a:hover {
+            color: red;
+            text-decoration: underline;
+        }  .important {
+            color: darkgreen;
+            font-size: 18px;
+            font-family: 'Courier New', monospace;
+        } .ombre-element {
+            box-shadow: 10px 10px 20px rgba(0,0,0,0.6);
+            padding: 10px;
+            background-color: white;
+            border-radius: 10px;
+            width: fit-content;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+<h1>🏎️ Formule 1 🏁</h1>
+ <div class="note">
+        <strong>Note :</strong> Ce site est un projet d'exercice HTML présentant quelques aspects de la Formule 1.
+    </div>
+  <h2>1. Introduction</h2>
+    <p>
+        La <span class="important">Formule 1</span> est le plus haut niveau de compétition automobile au monde. 
+        Les voitures, conçues avec une technologie de pointe, atteignent des vitesses incroyables sur des circuits du monde entier.
+    </p>
+       <p>
+        Ce sport exige non seulement des voitures puissantes, mais aussi des <em>pilotes talentueux</em> et une <strong>stratégie d’équipe</strong> 
+        bien coordonnée. Les fans suivent chaque saison avec passion et impatience.
+    </p>
+  <h2>2. Le Champion du Monde</h2>
+    <p>
+        Le pilote <u>Max Verstappen</u> est actuellement l’un des meilleurs de sa génération, remportant plusieurs titres consécutifs.
+    </p>
+ <div class="ombre-element">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMbbc69rmzP2Ek9dM-4dbsmKbHt1pxqZ9Hww&s" 
+             alt="Formule 1 : « Super Max » Verstappen champion du monde pour la 4e fois de suite !" 
+             title="Super Max Verstappen, champion du monde !" />
+    </div>
+ <h2>3. Liens utiles</h2>
+    <p>
+        👉 <a href="#video">Voir la vidéo plus bas</a> (lien interne dans la même page)<br><br>
+        🌍 <a href="https://www.formula1.com/" target="_blank" title="Site officiel de la Formule 1">Aller sur le site officiel de la F1</a><br><br>
+        📄 <a href="page2.html" target="_blank" title="Seconde page de notre site">Voir la seconde page</a>
+    </p>
+  <h2 id="video">4. Vidéo Formule 1</h2>
+    <p>
+        Voici une courte vidéo sur Dailymotion (durée entre 3 et 5 minutes) présentant les moments forts de la saison :
+    </p>
+    <iframe 
+        frameborder="0" 
+        width="480" 
+        height="270"
+        allowfullscreen
+        src="https://geo.dailymotion.com/player.html" 
+        title="Vidéo Formule 1 sur Dailymotion">
+    </iframe>
+
+    <footer style="margin-top: 30px; text-align:center;">
+        <p><small>© 2025 Projet HTML - Formule 1</small></p>
+    </footer>
+</body>
+</html>
